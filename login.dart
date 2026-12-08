@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:practice/home.dart';
+import 'package:practice/main_page.dart';
 
 class Login extends StatefulWidget {
   const Login({super.key});
@@ -36,11 +36,11 @@ class _LoginState extends State<Login> {
             ),
             ElevatedButton(
               onPressed: () {
-                if (usernameController.text == "aysaa" &&
+                if (usernameController.text == "Rishan" &&
                     passwordController.text == "chekku") {
                   Navigator.push(
                     context,
-                    MaterialPageRoute(builder: (context) => Home()),
+                    MaterialPageRoute(builder: (context) => MainPage()),
                   );
                 } else {
                   ScaffoldMessenger.of(context).showSnackBar(
