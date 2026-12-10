@@ -6,7 +6,12 @@ class Order extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("Orders"), centerTitle: true),
+      appBar: AppBar(
+        title: Text("Orders"),
+        centerTitle: true,
+        backgroundColor: Colors.blue,
+        foregroundColor: Colors.white,
+      ),
       body: Center(child: Text("My Orders")),
     );
   }

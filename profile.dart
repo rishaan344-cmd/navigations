@@ -6,15 +6,48 @@ class Profile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("Profile Page")),
+      appBar: AppBar(
+        title: Text("Profile Page"),
+        centerTitle: true,
+        backgroundColor: Colors.blue,
+        foregroundColor: Colors.white,
+      ),
       body: Column(
         children: [
-          Text("Name :Rishan"),
-          Text("Email :rishan123@gmail.com"),
-          ListTile(title: Text("My Orders")),
-          ListTile(title: Text("Wishlist")),
-          ListTile(title: Text("Notifications")),
-          ListTile(title: Text("Logout")),
+          SizedBox(height: 10),
+          Text(
+            "Name :Rishan",
+            style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+          ),
+          SizedBox(height: 10),
+          Text(
+            "Email :rishan123@gmail.com",
+            style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+          ),
+          ListTile(
+            title: Text(
+              "My Orders",
+              style: TextStyle(fontSize: 16, fontWeight: FontWeight.w500),
+            ),
+          ),
+          ListTile(
+            title: Text(
+              "Wishlist",
+              style: TextStyle(fontSize: 16, fontWeight: FontWeight.w500),
+            ),
+          ),
+          ListTile(
+            title: Text(
+              "Notifications",
+              style: TextStyle(fontSize: 16, fontWeight: FontWeight.w500),
+            ),
+          ),
+          ListTile(
+            title: Text(
+              "Logout",
+              style: TextStyle(fontSize: 16, fontWeight: FontWeight.w500),
+            ),
+          ),
         ],
       ),
     );
